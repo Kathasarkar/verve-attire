@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verve Attire</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+
+<body>
+    <div class="header-snippet">
+        <div class="container">
+            <div class="subscribe">
+                <span>Subscribe and get 20% off your fist order</span>
+            </div>
+        </div>
+    </div>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-4">
+                    <div class="logo">
+                        <a href="#"><img src="./images/logo-removebg-preview.png" alt="logo"></a>
+                    </div>
+                </div>
+                <div class="col-xl-8">
+
+                    <ul class="nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Category</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn nav-link" data-bs-toggle="modal" data-bs-target="#accountModal">
+                                <i class="bi bi-person"></i>
+                            </button>
+                            <div class="modal fade" id="accountModal">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content p-3">
+                                        <div class="modal-header border-0">
+                                            <h5 class="modal-title">My Account</h5>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <!-- <div class="account-btn">
+                                                <button type="button" class="login-btn" data-bs-toggle="tab">Login</button>
+                                            </div> -->
+                                            <ul class="nav nav-tabs mb-3" id="accountTabs">
+                                                <li class="nav-item">
+                                                    <a class="nav-link active" data-bs-toggle="tab"
+                                                        href="#loginTab">Login</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-bs-toggle="tab"
+                                                        href="#registerTab">Register</a>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content">
+                                                <div class="tab-pane fade show active" id="loginTab">
+                                                    <form>
+                                                        <div class="mb-3">
+                                                            <input type="email" class="form-control"
+                                                                placeholder="Enter your email">
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <input type="password" class="form-control"
+                                                                placeholder="Enter password">
+                                                        </div>
+
+                                                        <div class="d-flex justify-content-between mb-3">
+                                                            <div>
+                                                                <input type="checkbox" id="remember">
+                                                                <label for="remember">Remember Me</label>
+                                                            </div>
+                                                            <span><a href="#" class="text-decoration-none">Forgot
+                                                                    Password?</a></span>
+                                                        </div>
+                                                        <button class="btn btn-dark w-100">Login</button>
+                                                    </form>
+                                                </div>
+                                                <div class="tab-pane fade" id="registerTab">
+                                                    <form>
+                                                        <div class="mb-3">
+                                                            <input type="text" class="form-control"
+                                                                placeholder="Your name">
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <input type="email" class="form-control"
+                                                                placeholder="Your email">
+                                                        </div>
+                                                        <div class="mb-3">
+                                                            <input type="password" class="form-control"
+                                                                placeholder="Create password">
+                                                        </div>
+                                                        <button class="btn btn-dark w-100">Create Account</button>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn position-relative nav-link" data-bs-toggle="modal"
+                                data-bs-target="#cartModal">
+                                <i class="bi bi-bag"></i>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    0
+                                </span>
+                            </button>
+                            <div class="modal fade" id="cartModal">
+                                <div class="modal-dialog modal-dialog-end modal-dialog-centered">
+                                    <div class="modal-content p-4 text-center">
+                                        <div class="modal-header border-0">
+                                            <span class="modal-title cart-title">Your Cart</span>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="empty-cart-icon mb-3">
+                                                <i class="bi bi-bag-x" style="font-size: 50px; color: #999;"></i>
+                                            </div>
+                                            <span class="fw-bold">Your cart is empty</span>
+                                            <p class="text-muted mb-4">Looks like you haven't added anything yet.</p>
+                                            <button class="btn btn-dark w-100">
+                                                Continue Shopping
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <button type="button" class="btn nav-link" data-bs-toggle="modal"
+                                data-bs-target="#wishlistModal">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="modal fade" id="wishlistModal" tabindex="-1"
+                                aria-labelledby="wishlistModalLabel" aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content">
+                                        <div class="modal-header border-0">
+                                            <span class="modal-title" id="wishlistModalLabel">Your Wishlist</span>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body text-center">
+                                            <i class="bi bi-heart fs-1 text-muted"></i>
+                                            <p class="mt-3 mb-0 text-muted">
+                                                Your wishlist is empty.
+                                            </p>
+                                            <a href="#" class="btn mt-3">
+                                                Browse Products
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <button type="button" class="nav-search nav-link" data-bs-toggle="modal"
+                                data-bs-target="#searchModal">
+                                <i class="bi bi-search"></i>
+                            </button>
+                            <div class="modal fade" id="searchModal">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <div class=""></div>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                                        </div>
+                                        <div class="modal-body">
+                                            <form action="" id="search-frm">
+                                                <label for="search"></label>
+                                                <input type="search" class="form-control" id="search"
+                                                    placeholder="Enter Your Keyword" name="srch"><i
+                                                    class="bi bi-search"></i>
+                                            </form>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <span>Hot Searches:</span>
+                                            <div class="search-category">
+                                                <ul>
+                                                    <li><a href="#" class="search-pick">Women</a></li>
+                                                    <li><a href="#" class="search-pick">Men</a></li>
+                                                    <li><a href="#" class="search-pick">New Arrivals</a></li>
+                                                    <li><a href="#" class="search-pick">Offers</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- end header section  -->
+    <div class="clear-fix"></div>
+
+    <!-- start offer-banner section  -->
+
+    <section id="offer-banner">
+        <div class="container-fluid">
+            <div class="marquee-wrapper">
+                <div class="marquee-content">
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                    <span class="announcement">
+                        ⚡ FREE SHIPPING ON ALL US ORDER OR ORDER ABOVE $200
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end offer-banner section  -->
+
+    <!-- start hero section  -->
+
+    <section id="hero">
+        <div class="container-fluid">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="slide-box-1">
+                            <div class="slide-info">
+                                <div class="accent-line"></div>
+                                <span>EXPRESS YOURSELF</span>
+                                <h1>Exclusive Collection</h1>
+                                <div class="hero-btns">
+                                    <div class="hero-btn-1">
+                                        <a href="#">Shop Now <i class="icon-arrow">↗</i>
+                                        </a>
+                                    </div>
+                                    <div class="hero-btn-2">
+                                        <a href="#">Explore Collection <i class="icon-arrow">↗</i></a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slide-box-2">
+                            <div class="slide-info">
+                                <div class="accent-line"></div>
+                                <span>EXPRESS YOURSELF</span>
+                                <h2>Exclusive Collection</h2>
+                                <div class="hero-btns">
+                                    <div class="hero-btn-1">
+                                        <a href="#">Shop Now <i class="icon-arrow">↗</i>
+                                        </a>
+                                    </div>
+                                    <div class="hero-btn-2">
+                                        <a href="#">Explore Collection <i class="icon-arrow">↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slide-box-3">
+                            <div class="slide-info">
+                                <div class="accent-line"></div>
+                                <span>EXPRESS YOURSELF</span>
+                                <h2>Exclusive Collection</h2>
+                                <div class="hero-btns">
+                                    <div class="hero-btn-1">
+                                        <a href="#">Shop Now <i class="icon-arrow">↗</i>
+                                        </a>
+                                    </div>
+                                    <div class="hero-btn-2">
+                                        <a href="#">Explore Collection <i class="icon-arrow">↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slide-box-4">
+                            <div class="slide-info">
+                                <div class="accent-line"></div>
+                                <span>EXPRESS YOURSELF</span>
+                                <h2>Exclusive Collection</h2>
+                                <div class="hero-btns">
+                                    <div class="hero-btn-1">
+                                        <a href="#">Shop Now <i class="icon-arrow">↗</i>
+                                        </a>
+                                    </div>
+                                    <div class="hero-btn-2">
+                                        <a href="#">Explore Collection <i class="icon-arrow">↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slide-box-5">
+                            <div class="slide-info">
+                                <div class="accent-line"></div>
+                                <span>EXPRESS YOURSELF</span>
+                                <h2>Exclusive Collection</h2>
+                                <div class="hero-btns">
+                                    <div class="hero-btn-1">
+                                        <a href="#">Shop Now <i class="icon-arrow">↗</i>
+                                        </a>
+                                    </div>
+                                    <div class="hero-btn-2">
+                                        <a href="#">Explore Collection <i class="icon-arrow">↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- end hero section  -->
+    <!-- start about section  -->
+
+    <section id="about">
+        <div class="container">
+            <div class="about-heading">
+                <span>IN THE PRESS</span>
+            </div>
+            <div class="about-tabs my-5">
+                <div class="tab-content my-5" id="myBottomTabContent">
+                    <div class="tab-pane fademy-5" id="menu1-content" aria-labelledby="menu1-tab">
+                        <p>Style is the silent language we speak before we ever say a word — let your presence tell the
+                            world your story.</p>
+                    </div>
+                    <div class="tab-pane fade show my-5 active" id="menu2-content" role="tabpanel"
+                        aria-labelledby="menu2-tab">
+                        <p>"In a world full of trends, true elegance remains timeless — crafted for the woman who
+                            defines her own beauty."</p>
+                    </div>
+                    <div class="tab-pane fade my-5" id="menu3-content" role="tabpanel" aria-labelledby="menu3-tab">
+                        <p>"Where sophistication meets individuality — designed to elevate every moment you step into."
+                        </p>
+                    </div>
+                </div>
+                <ul class="nav nav-tabs justify-content-center my-5" id="myBottomTabs" role="tablist">
+                    <li class="nav-item my-5" role="presentation">
+                        <button class="nav-link my-5" id="menu1-tab" data-bs-toggle="tab"
+                            data-bs-target="#menu1-content" type="button" role="tab">
+                            <img src="./images/brand-1.webp" class="brand-logo">
+                        </button>
+                    </li>
+
+                    <li class="nav-item my-5" role="presentation">
+                        <button class="nav-link my-5 active" id="menu2-tab" data-bs-toggle="tab"
+                            data-bs-target="#menu2-content" type="button" role="tab">
+                            <img src="./images/brand-2.webp" class="brand-logo">
+                        </button>
+                    </li>
+
+                    <li class="nav-item my-5" role="presentation">
+                        <button class="nav-link my-5" id="menu3-tab" data-bs-toggle="tab"
+                            data-bs-target="#menu3-content" type="button" role="tab">
+                            <img src="./images/brand-3.webp" class="brand-logo">
+                        </button>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </section>
+    <!-- end about section  -->
+    <!-- start category section  -->
+
+    <section id="category">
+        <div class="container">
+            <div class="category-tabs my-5">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item">
+                        <a class="nav-link active" data-bs-toggle="tab" href="#men">Shop Men</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#women">Shop Women</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#kid">Shop Kid</a>
+                    </li>
+                </ul>
+
+                <!-- Tab panes -->
+                <div class="tab-content">
+                    <div class="tab-pane container active" id="men">
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-men-1.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>LEATHER <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-men-2.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>DENIM <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-men-3.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>SWIMWEAR <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane container fade" id="women">
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-women-1.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>Casual <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-women-2.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>DENIM <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-women-3.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>SWIMWEAR <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane container fade" id="kid">
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-kid-1.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>Boy <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-kid-2.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>Girl <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="category-box">
+                                    <div class="category-image">
+                                        <img src="./images/home1-kid-3.avif" alt="">
+                                    </div>
+                                    <div class="category-btn">
+                                        <a href="#"><button>Kid <i class="icon-arrow">↗</i></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- end category section  -->
+    <!-- start new arrival section  -->
+    <section id="new-arrival">
+        <div class="new-arrival-heading">
+            <h2>NEW ARRIVALS</h2>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/new-arrival-1.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/new-arrival-back-1.webp" alt="new-arrival-back" class="back-image">
+                            <span>New</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">T-Shirt with Slogan</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$30.00 - $35.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/new-arrival-2.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-back-2.webp" alt="new-arrival-back" class="back-image">
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">T-Shirt with Decorative</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$26.00 - $28.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/new-arrival-3.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-back-3.webp" alt="new-arrival-back" class="back-image">
+                            <span>New</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">Printed T-Shirt</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$40.00 - $42.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/new-arrival-4.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-back-4.webp" alt="new-arrival-back" class="back-image">
+                            <span>Sold Out</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">Viscose T-Shirt</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$45.00 - $48.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/arrival-woman-1.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-woman-side-1.webp" alt="new-arrival-back" class="back-image">
+                            <span>New</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">T-Shirt with Slogan</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$30.00 - $35.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/arrival-woman-2.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-woman-back-2.webp" alt="new-arrival-back" class="back-image">
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">T-Shirt with Decorative</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$26.00 - $28.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/arrival-woman-3.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-woman-back-3.webp" alt="new-arrival-back" class="back-image">
+                            <span>New</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">Viscose T-Shirt</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$45.00 - $48.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="arrival-box">
+                        <div class="arrival-image">
+                            <img src="./images/arrival-woman-4.webp" alt="new-arrival" class="front-image">
+                            <img src="./images/arrival-woman-back-4.webp" alt="new-arrival-back" class="back-image">
+                            <span>New</span>
+                            <div class="hover-actions">
+                                <div class="side-btn">
+                                    <ul>
+                                        <li><a href="#" class="action-btn wishlist" title="Add to Wishlist">
+                                                <i class="bi bi-heart"></i> </a></li>
+                                        <li><a href="#" class="action-btn cart" title="Add to Cart">
+                                                <i class="bi bi-cart3"></i>
+                                            </a></li>
+                                    </ul>
+
+                                </div>
+                                <div class="select-btn">
+                                    <a href="#">Select Options <i class="icon-arrow">↗</i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="arrival-info">
+                            <span>FASHION</span>
+                            <h3><a href="#">Viscose T-Shirt</a></h3>
+                            <ul>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li>(2)</li>
+                            </ul>
+                            <p>$45.00 - $48.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="new-arrival-btn">
+                <a href="#">Shop All Product <i class="icon-arrow">↗</i></a>
+            </div>
+        </div>
+    </section>
+    <!-- end new arrival section  -->
+    <!-- start testimonial section  -->
+
+    <section id="testimonial">
+        <div class="testimonial-heading">
+            <span>TESTIMONIALS</span>
+            <h2>WHAT CUSTOMERS SAY</h2>
+        </div>
+        <div class="container">
+            <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-box">
+                            <div class="review-heading">
+                                <div class="review-image">
+                                    <img src="./images/review-1.webp" alt="">
+                                </div>
+                                <div class="review-name">
+                                    <h3>Jennifer</h3>
+                                    <span>From California</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-body">
+                                <div class="review-rating">
+                                    <ul>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                        <li><i class="bi bi-star-fill"></i></li>
+                                    </ul>
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Excellence In Every Detail And Every Service</h4>
+                                    <p>I’ve tried many fashion brands, but TrendLuxe truly stands out for exceptional
+                                        quality and unique style. The clothing feels luxurious, and my style has
+                                        honestly never looked better.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+    <!-- end testimonial section  -->
+    <!-- start feature section  -->
+
+    <section id="feature">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3">
+                    <div class="feature-box">
+                        <div class="feature-image">
+                            <img src="./images/sustainable materials.jpg" alt="sustainable materials">
+                        </div>
+                        <div class="feature-body">
+                            <h3>Sustainable Materials</h3>
+                            <p>Experience eco-friendly shopping with products made from sustainably sourced materials.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="feature-box">
+                        <div class="feature-image">
+                            <img src="./images/return policy.jpg" alt="return policy">
+                        </div>
+                        <div class="feature-body">
+                            <h3>30 Days Free Returns</h3>
+                            <p>Shop with complete confidence, knowing you’re covered by our 30-day free return policy on
+                                all of our products.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="feature-box">
+                        <div class="feature-image">
+                            <img src="./images/free delivery.jpg" alt="free delivery">
+                        </div>
+                        <div class="feature-body">
+                            <h3>Free Delivery</h3>
+                            <p>Enjoy free delivery on all orders exceeding 200 USD, bringing more value to your shopping
+                                experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="feature-box">
+                        <div class="feature-image">
+                            <img src="./images/cash on delivery.jpg" alt="cash on delivery">
+                        </div>
+                        <div class="feature-body">
+                            <h3>COD Delivery</h3>
+                            <p>Enjoy the convenience of Cash on Delivery (COD) for a secure and hassle-free shopping
+                                experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end feature section  -->
+    <!-- start style section  -->
+
+    <section id="style">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <div class="style-box">
+                        <div class="style-title">
+                            <span>LOVE AT FIRST SIGHT</span>
+                            <h2>Curated Outfits To Help You <br>Recreate Your Favorite Styles.</h2>
+                        </div>
+                        <div class="style-info">
+                            <div class="row">
+                                <div class="col-xl-6">
+                                    <div class="arrival-image">
+                                        <img src="./images/style-1.webp" alt="style-front" class="front-image">
+                                        <img src="./images/style-1-back.webp" alt="style-back" class="back-image">
+                                    </div>
+                                </div>
+                                <div class="col-xl-6">
+                                    <div class="style-body">
+                                        <ul>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li>(0)</li>
+                                        </ul>
+                                        <p><a href="#">Eco aware hooded transitional jacket</a></p>
+                                        <span>$18.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="style-info">
+                            <div class="row">
+                                <div class="col-xl-6">
+                                    <div class="arrival-image">
+                                        <img src="./images/arrival-woman-3.webp" alt="style-front" class="front-image">
+                                        <img src="./images/arrival-woman-back-3.webp" alt="style-back"
+                                            class="back-image">
+                                    </div>
+                                </div>
+                                <div class="col-xl-6">
+                                    <div class="style-body">
+                                        <ul>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li>(0)</li>
+                                        </ul>
+                                        <p><a href="#">High turtleneck jumper</a></p>
+                                        <span>$22.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- end style section  -->
+
+    <!-- start tranding section  -->
+
+    <section id="trending">
+        <div class="container">
+            <div class="trending-heading">
+                <h2>WEEKLY TRENDING</h2>
+                <p>Unique Trending Items of the Season are Already on Sale</p>
+            </div>
+            <div class="row">
+                <div class="col-xl-4">
+                    <div class="trending-image-box">
+                        <div class="trending-image">
+                            <img src="./images/trending-1.webp" alt="trending 1">
+                        </div>
+                        <div class="trending-image">
+                            <img src="./images/trending-2.webp" alt="trending 2">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="trending-image-box">
+                        <div class="trending-image">
+                            <img src="./images/trending-3.webp" alt="trending 3">
+                        </div>
+                        <div class="trending-image">
+                            <img src="./images/trending-4.webp" alt="trending 4">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="trending-info">
+                        <div class="trending-title">
+                            <h3>Jumper with decorative detailing</h3>
+                            <span>$28.00 – $36.00</span>
+                            <p>Full of flavour but with palate cleansing acidity, our kiwifruit are rich in fibre and
+                                packed with the enzyme actinidin which are brilliant for digestion.</p>
+                        </div>
+
+                        <div class="size-chart">
+                            <p class="mb-6">SIZE :</p>
+                            <div class="d-flex gap-3">
+                                <button class="size-box">L</button>
+                                <button class="size-box active">M</button>
+                                <button class="size-box disabled" disabled>
+                                    <span>S</span>
+                                </button>
+                                <button class="size-box">XL</button>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="trending-cart">
+                                    <div class="qty-box">
+                                        <button class="qty-btn">−</button>
+                                        <span class="qty-value">1</span>
+                                        <button class="qty-btn">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="trending-cart">
+                                    <button class="cart">ADD TO CART</button>
+                                </div>
+                            </div>
+                            <div class="col-xl-4">
+                                <div class="trending-cart">
+                                    <button class="wishlist"><i class="bi bi-star"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end trending section  -->
+
+    <!-- start journal section  -->
+
+    <section id="journal">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <div class="journal-title">
+                        <h2>OUR JOURNAL</h2>
+                        <p>Discover fashion insights, style tips, and the latest trends here.</p>
+                    </div>
+                </div>
+                <div class="col-xl-6">
+                    <div class="journal-btn">
+                        <a href="#"><button>View All<i class="icon-arrow">↗</i></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xl-4">
+                    <div class="journal-box">
+                        <div class="journal-image">
+                            <img src="./images/fashion-blog-7-768x497.jpg" alt="journal 1">
+                        </div>
+                        <div class="journal-info">
+                            <span>ACCESSORIES</span>
+                            <h3>Layering Like a Pro: How to Style for Every Season</h3>
+                            <div class="journal-others">
+                                <div class="row">
+                                    <div class="col-xl-4">
+                                        <span>Jan 05, 2025</span>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <p>By Admin</p>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <a href="#" class="journal-button"><i>↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="journal-box">
+                        <div class="journal-image">
+                            <img src="./images/journal-2.webp" alt="journal-2">
+                        </div>
+                        <div class="journal-info">
+                            <span>ACCESSORIES</span>
+                            <h3>Layering Like a Pro: How to Style for Every Season</h3>
+                            <div class="journal-others">
+                                <div class="row">
+                                    <div class="col-xl-4">
+                                        <span>Jan 05, 2025</span>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <p>By Admin</p>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <a href="#" class="journal-button"><i>↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4">
+                    <div class="journal-box">
+                        <div class="journal-image">
+                            <img src="./images/journal-3.webp" alt="journal-3">
+                        </div>
+                        <div class="journal-info">
+                            <span>ACCESSORIES</span>
+                            <h3>Layering Like a Pro: How to Style for Every Season</h3>
+                            <div class="journal-others">
+                                <div class="row">
+                                    <div class="col-xl-4">
+                                        <span>Jan 05, 2025</span>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <p>By Admin</p>
+                                    </div>
+                                    <div class="col-xl-4">
+                                        <a href="#" class="journal-button"><i>↗</i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end journal section  -->
+    <!-- start newsletter section  -->
+
+    <section id="newsletter">
+        <div class="container">
+            <div class="newsletter-heading">
+                <h2>SUBSCRIBLE & GET 15% DISCOUNT</h2>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="ENTER YOUR EMAIL" required>
+                <button type="submit">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- end newsletter section  -->
+
+    <!-- start footer section  -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3">
+                    <div class="footer-head">
+                        <div class="footer-image">
+                            <a href="#"><img src="./images/logo-removebg-preview.png" alt="footer logo"></a>
+                        </div>
+                        <div class="footer-info">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ab, magnam quasi! Provident
+                                enim, at facere fuga, animi quisquam velit natus sint.</p>
+                        </div>
+                        <div class="footer-social">
+                            <span>Follow Us On</span>
+                            <ul>
+                                <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+                                <li><a href="#"><i class="bi bi-twitter-x"></i></a></li>
+                                <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="footer-body">
+                        <span>QUICK LINKS</span>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Category</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">FAQS</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="footer-body">
+                        <span>HELP & SUPPORT</span>
+                        <ul>
+                            <li><a href="#">Help and Advice</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Terms and conditions</a></li>
+                            <li><a href="#">Refund Policy</a></li>
+                            <li><a href="#">Size Guide</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="footer-body">
+                        <span>MY ACCOUNT</span>
+                        <ul>
+                            <li><a href="#">Login</a></li>
+                            <li><a href="#">Register Account</a></li>
+                            <li><a href="#">My Wishlist</a></li>
+                            <li><a href="#">My Compare</a></li>
+                            <li><a href="#">Checkout</a></li>
+                        </ul>
+                    </div>
+                    <div class="payment-option">
+                        <ul>
+                            <li><img src="./images/visa.png" alt="visa"></li>
+                            <li><img src="./images/American_Express.png" alt="American_Express"></li>
+                            <li><img src="./images/Maestro_logo.png" alt="Maestro"></li>
+                            <li><img src="./images/paypal-784404_1280.png" alt="paypal"></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class="copyright">
+            <span>Copyright © 2026 <a href="#">Verve Attire.</a> All Rights Reserved. </span>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            autoplay: {
+                delay: 1800,
+                disableOnInteraction: false,
+            },
+            loop: true,
+            effect: "fade",
+        });
+    </script>
+
+    <script>
+        var swiper = new Swiper(".testimonialSwiper", {
+            spaceBetween: 25,
+            centeredSlides: false,
+            loop: true,
+            loopAdditionalSlides: 2,
+            watchSlidesProgress: true,
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1
+                },
+                800: {
+                    slidesPerView: 2
+                },
+            },
+            autoplay: {
+                delay: 2000,
+                disableOnInteraction: false,
+            },
+            loop: true,
+        });
+    </script>
+</body>
+
+</html>
