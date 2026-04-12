@@ -38,6 +38,7 @@ span {
 
 .header-snippet {
     position: relative;
+    border-bottom: 1px solid #0F0F0F;
 }
 
 .header-snippet form {
@@ -78,42 +79,43 @@ span {
     top: 25px;
 }
 
-header {
-    width: 100%;
-    height: auto;
-    background-color: var(--Primary-base);
+/* ================= NAVBAR ================= */
+
+.navbar {
     padding: 10px 0;
 }
 
-header .row {
+/* Logo */
+.navbar-brand img {
+    width: 120px;
+    height: auto;
+}
+
+/* Nav alignment */
+.navbar-nav {
     align-items: center;
 }
 
-header .logo img {
-    width: 150px;
-    height: 100%;
-}
-
-.nav {
-    float: right;
-}
-
-.nav-item a {
-    font-size: 25px;
-    color: var(--highlight-color);
+/* Menu links */
+.navbar-nav .nav-link {
+    font-size: 19px;
     font-weight: 600;
+    color: var(--highlight-color);
+    margin: 0 10px;
 }
 
-.nav-item a:hover {
+.navbar-nav .nav-link:hover {
     color: #000;
 }
 
+/* Icons */
 .nav-link i {
-    font-size: 20px;
+    font-size: 18px;
     color: #000;
     border: 1px solid #000;
-    padding: 5px 10px;
+    padding: 6px 10px;
     border-radius: 50%;
+    transition: 0.3s;
 }
 
 .nav-link i:hover {
@@ -121,97 +123,54 @@ header .logo img {
     color: #fff;
 }
 
-#loginTab span a {
-    font-size: 16px;
+/* ================= MOBILE TOGGLER ================= */
+
+.navbar-toggler{
+    background: none !important;
+    border: none !important;
+}
+.navbar-toggler:focus,
+.navbar-toggler:active {
+    outline: none !important;
+    box-shadow: none !important;
+    background: none !important;
+}
+.custom-toggler span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #000;
+    position: relative;
 }
 
-#loginTab,
-#registerTab {
-    font-size: 17px;
+.custom-toggler span::before,
+.custom-toggler span::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 2px;
+    background: #000;
+    left: 0;
 }
 
-.nav-tabs .nav-link {
-    font-size: 16px !important;
+.custom-toggler span::before {
+    top: -7px;
 }
 
-.nav-tabs .nav-link.active {
-    background-color: #2c3e5051 !important;
+.custom-toggler span::after {
+    top: 7px;
 }
 
-.cart-title {
-    font-size: 22px;
-    font-weight: 600;
-}
+/* ================= MOBILE FIX ================= */
+
 
 .modal {
-    padding: 15px 30px;
+    padding: 15px 20px;
 }
 
 .modal-lg {
-    width: 750px !important;
+    max-width: 750px;
 }
-
-.modal-header {
-    justify-content: space-between !important;
-}
-
-.search-wrapper {
-    border: 1px solid #ccc;
-    border-radius: 30px;
-    padding: 5px 12px;
-    overflow: hidden;
-    width: 70%;
-}
-
-.modal-header .btn-close {
-    padding: 0 !important;
-    margin: 0 !important;
-}
-
-#wishlistModal .modal-header span {
-    font-size: 22px !important;
-    font-weight: 600 !important;
-
-}
-
-#wishlistModal .modal-body a {
-    border: 1px solid #000;
-    font-size: 17px !important;
-    padding: 5px 20px !important;
-    border-radius: 25px;
-}
-
-#wishlistModal .modal-body a:hover {
-    color: #fff;
-    background-color: #2C3E50;
-}
-
-#wishlistModal .modal-header span {
-    font-size: 16px;
-    font-weight: 500;
-}
-
-.search-wrapper input {
-    border: none !important;
-    box-shadow: none !important;
-}
-
-.search-wrapper input:focus {
-    outline: none;
-}
-
-.search-icon {
-    border: none;
-    background: transparent;
-}
-
-.search-icon i {
-    background-color: #000;
-    color: #fff;
-    padding: 5px 10px;
-    border-radius: 50%;
-}
-
 #search-frm {
     border: 1px solid #7b7a7a;
     display: flex;
@@ -224,6 +183,7 @@ header .logo img {
 
 #search-frm input {
     border: none !important;
+    box-shadow: none !important;
 }
 
 #search-frm i {
@@ -232,41 +192,21 @@ header .logo img {
     padding: 8px 12px;
     border-radius: 50%;
     cursor: pointer;
-
 }
 
-#searchModal .modal-footer {
-    align-items: center !important;
-    justify-content: center !important;
-}
-
-.modal-body {
-    margin-top: 25px;
-}
-
-.search-category ul {
-    padding: 0 !important;
-}
-
-.search-category ul li {
-    display: inline;
-
-}
-
-.search-category .search-pick {
-    margin: 0 5px;
-    color: #000;
-    text-decoration: none;
+#wishlistModal .modal-body a {
     border: 1px solid #000;
-    border-radius: 25px;
-    padding: 5px 15px;
     font-size: 15px;
+    padding: 5px 20px;
+    border-radius: 25px;
 }
 
-.search-category ul li a:hover {
-    background-color: #000;
+#wishlistModal .modal-body a:hover {
     color: #fff;
+    background-color: #2C3E50;
 }
+
+/* end header  */
 
 #offer-banner {
     width: 100%;
